@@ -7,7 +7,7 @@ Bienvenido a mi perfil de GitHub. Soy un apasionado por los datos, la tecnologí
 🚀 Sobre mí
 
 🔍 Enfocado en: Análisis de datos, Business Intelligence, Machine Learning básico.
-🌱 Actualmente aprendiendo: Ciberseguridad, SQL avanzado y APIs para integraciones.
+🌱 Actualmente aprendiendo: Ciberseguridad (beca de Google), SQL avanzado y APIs para integraciones.
 
 🛠 Herramientas:
 
@@ -32,9 +32,8 @@ Español (nativo), Inglés (intermedio B1)
 
 📫 Cómo contactarme
 
-📧 Email: carloseortize@hotmail.com
+📧 [Email](carloseortize@hotmail.com)
 
-🔗 LinkedIn
-www.linkedin.com/in/carlos-esteban-ortiz-espitia
+🔗 [LinkedIn](www.linkedin.com/in/carlos-esteban-ortiz-espitia)
 
 ⚡ Dato curioso: Nunca me quedo con la duda 
